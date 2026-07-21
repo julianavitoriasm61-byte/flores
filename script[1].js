@@ -1,0 +1,1 @@
+document.querySelector('.bouquet').onclick=()=>{document.querySelector('.bouquet').animate([{transform:'scale(1)'},{transform:'scale(1.08)'},{transform:'scale(1)'}],{duration:500})}
